@@ -1,0 +1,23 @@
+import tkinter as tk
+obj = tk.Tk()
+obj.title("Student Management System")
+obj.geometry("400x300")
+title = tk.Label(obj, text="Student Management System",
+                 font=("Arial", 18, "bold"))
+title.grid(row=0, column=0, columnspan=2, pady=10)
+uname_label = tk.Label(obj, text="Name")
+uname_label.grid(row=1, column=0, padx=10, pady=5)
+uname_entry = tk.Entry(obj)
+uname_entry.grid(row=1, column=1, padx=10, pady=5)
+age_label = tk.Label(obj, text="Age")
+age_label.grid(row=2, column=0, padx=10, pady=5)
+age_scale = tk.Scale(obj, from_=0, to=100, orient=tk.HORIZONTAL)
+age_scale.grid(row=2, column=1, padx=10, pady=5)
+course_label = tk.Label(obj, text="Course")
+course_label.grid(row=3, column=0, padx=10, pady=5)
+course_entry = tk.Entry(obj)
+course_entry.grid(row=3, column=1, padx=10, pady=5)
+submit_btn = tk.Button(obj, text="Submit")
+submit_btn.grid(row=4, column=0, columnspan=2, pady=15)
+obj.mainloop()
+
